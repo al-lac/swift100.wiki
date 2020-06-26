@@ -1,14 +1,14 @@
 # Days 1-12: Introduction to Swift
 
-Day 1 – variables, simple data types, and string interpolation [X on 23.06.2020]
+Day 1 – variables, simple data types, and string interpolation [X on 24.06.2020]
 
     al-lac: Just the basic, know most of it already.
 
-Day 2 – arrays, dictionaries, sets, and enums [X on 24.06.2020]
+Day 2 – arrays, dictionaries, sets, and enums [X on 25.06.2020]
 
     al-lac: Bit more advanced, still know a lot of stuff from before.
 
-Day 3 – operators and conditions [X on 25.06.2020]
+Day 3 – operators and conditions [X on 26.06.2020]
 
     al-lac: Getting more complex know, some new stuff for me. 
 
