@@ -14,15 +14,15 @@ Day 3 – operators and conditions [X on 26.06.2020]
 
     al-lac: Getting more complex know, some new stuff for me. 
 
-Day 4 – loops, loops, and more loops [X on 29.06.2020]
+Day 4 – loops, loops, and more loops [X on 27.06.2020]  
 
     al-lac: Loop time! Still quite a lot of known stuff, but good to refresh for sure!
 
-Day 5 – functions, parameters, and errors [X on 30.06.2020] 
+Day 5 – functions, parameters, and errors [X on 29.06.2020]  
 
     al-lac: Really useful. Learned some new things, refreshed some as well.
 
-Day 6 – closures part one  
+Day 6 – closures part one [X on 30.06.2020]  
 
     al-lac: Wow, that was really complex. I do not see myself using those for now, but we will see. Why does there have to be a second part? :-P 
 
