@@ -19,7 +19,13 @@ Day 4 – loops, loops, and more loops
     al-lac: Loop time! Still quite a lot of known stuff, but good to refresh for sure!
 
 Day 5 – functions, parameters, and errors  
+
+    al-lac: Really useful. Learned some new things, refreshed some as well.
+
 Day 6 – closures part one  
+
+    al-lac: Wow, that was really complex. I do not see myself using those for now, but we will see. Why does there have to be a second part? :-P 
+
 Day 7 – closures part two  
 Day 8 – structs, properties, and methods  
 Day 9 – access control, static properties, and laziness  
