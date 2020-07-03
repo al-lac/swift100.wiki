@@ -26,8 +26,14 @@ Day 6 – closures part one [X on 30.06.2020]
 
     al-lac: Wow, that was really complex. I do not see myself using those for now, but we will see. Why does there have to be a second part? :-P 
 
-Day 7 – closures part two  
-Day 8 – structs, properties, and methods  
+Day 7 – closures part two [X on 30.06.2020]
+
+    al-lac: See Day 6
+  
+Day 8 – structs, properties, and methods [X on 03.07.2020]  
+
+    al-lac: Really interesting, can imagine a few use cases for structs. 
+
 Day 9 – access control, static properties, and laziness  
 Day 10 – classes and inheritance  
 Day 11 – protocols, extensions, and protocol extensions  
