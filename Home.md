@@ -34,7 +34,10 @@ Day 8 – structs, properties, and methods [X on 03.07.2020]
 
     al-lac: Really interesting, can imagine a few use cases for structs. 
 
-Day 9 – access control, static properties, and laziness  
+Day 9 – access control, static properties, and laziness [X on 05.07.2020]  
+
+    al-lac: More useful stuff for structs.
+
 Day 10 – classes and inheritance  
 Day 11 – protocols, extensions, and protocol extensions  
 Day 12 – optionals, unwrapping, and typecasting  
