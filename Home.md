@@ -38,7 +38,7 @@ Day 9 – access control, static properties, and laziness [X on 05.07.2020]
 
     al-lac: More useful stuff for structs.
 
-Day 10 – classes and inheritance  
+Day 10 – classes and inheritance  [X on 08.07.2020]
 
     al-lac: Good to finally get to know classes, will be used a lot. 
 
