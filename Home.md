@@ -42,7 +42,10 @@ Day 10 – classes and inheritance  [X on 08.07.2020]
 
     al-lac: Good to finally get to know classes, will be used a lot. 
 
-Day 11 – protocols, extensions, and protocol extensions  
+Day 11 – protocols, extensions, and protocol extensions [X on 09.07.2020]
+
+    al-lac: That is some really interesting stuff. Did not know a lot about this!
+  
 Day 12 – optionals, unwrapping, and typecasting  
 
 # Days 13-15: Consolidation I
