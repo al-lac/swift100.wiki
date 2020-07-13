@@ -46,11 +46,16 @@ Day 11 – protocols, extensions, and protocol extensions [X on 09.07.2020]
 
     al-lac: That is some really interesting stuff. Did not know a lot about this!
   
-Day 12 – optionals, unwrapping, and typecasting  
+Day 12 – optionals, unwrapping, and typecasting [X on 12.07.2020]
+
+    al-lac: More useful and unknown stuff. Will be nice to see this in an actual project! 
 
 # Days 13-15: Consolidation I
 
-Day 13 – Swift review, day one  
+Day 13 – Swift review, day one [X on 13.07.2020]
+
+    al-lac: I seem to remember the basics. 
+  
 Day 14 – Swift review, day two  
 Day 15 – Swift review, day three  
 
