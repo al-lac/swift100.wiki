@@ -57,6 +57,9 @@ Day 13 – Swift review, day one [X on 13.07.2020]
     al-lac: I seem to remember the basics. 
   
 Day 14 – Swift review, day two  
+
+    al-lac: Good to refresh the more complex stuff!
+
 Day 15 – Swift review, day three  
 
 # Days 16-22: Starting iOS
