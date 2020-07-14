@@ -56,7 +56,7 @@ Day 13 – Swift review, day one [X on 13.07.2020]
 
     al-lac: I seem to remember the basics. 
   
-Day 14 – Swift review, day two  
+Day 14 – Swift review, day two [X on 14.07.2020] 
 
     al-lac: Good to refresh the more complex stuff!
 
